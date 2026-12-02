@@ -108,10 +108,12 @@ skills/founder-po/SKILL.md            cuerpo siempre cargado: postura, 12 princi
 skills/founder-po/references/         guías cargadas bajo demanda, una sección cada vez
   conflicts.md                        31 reglas por condición donde las fuentes se contradicen
   operating-loop.md                   la ejecución de la mañana paso a paso
+  roles.md                            roles de generador, juez y crítico en contextos separados
   memory.md                           límites, limpieza y reglas contra la contaminación de .po/
   sources.md                          las 99 charlas de origen
 skills/founder-po/templates/          archivos de .po/ y formato de especificación de tareas
 skills/founder-po/scripts/po_lint.py  comprobación de tamaño y frescura
+tests/                                pruebas del lint y pares de ideas etiquetados para evaluar al juez
 ```
 
 ## Créditos

@@ -108,10 +108,12 @@ skills/founder-po/SKILL.md            always-loaded body: stance, 12 principles,
 skills/founder-po/references/         playbooks loaded on demand, one section at a time
   conflicts.md                        31 condition-based rulings where sources disagree
   operating-loop.md                   the morning run step by step
+  roles.md                            generator, judge, and critic roles run in separate contexts
   memory.md                           caps, cleanup, and contamination rules for .po/
   sources.md                          the 99 source talks
 skills/founder-po/templates/          .po/ files and the task spec format
 skills/founder-po/scripts/po_lint.py  size and freshness check
+tests/                                lint tests and labeled idea pairs for checking the judge
 ```
 
 ## Credits

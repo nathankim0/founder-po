@@ -11,6 +11,7 @@ skills/founder-po/SKILL.md            always-loaded body (under 200 lines, Korea
 skills/founder-po/references/         on-demand playbooks, conflict rules, operating loop, memory rules, sources
 skills/founder-po/templates/          formats for the project's .po/ files and task specs
 skills/founder-po/scripts/po_lint.py  size and freshness check for .po/ (standard library only)
+tests/                                lint tests and labeled idea pairs for checking the judge role
 .claude-plugin/                       plugin and marketplace manifests
 ATTRIBUTIONS.md                       credits for the talks and open-source projects studied
 ```
@@ -29,7 +30,7 @@ ATTRIBUTIONS.md                       credits for the talks and open-source proj
      ```
 3. **Docs-only changes do not release.** README, AGENTS.md, images, and typo fixes get no version bump.
 4. **Keep READMEs in sync.** `README.md` (English, default), `README.ko.md` (Korean), `README.zh.md` (Simplified Chinese), and `README.es.md` (Spanish) have the same sections in the same order. A change to one goes into all four in the same commit.
-5. **Validate before committing** a distribution change: `claude plugin validate .` passes, and `python3 skills/founder-po/scripts/po_lint.py <dir>` prints `ok` on a `.po/` made from the templates.
+5. **Validate before committing** a distribution change: `claude plugin validate .` passes, `python3 -m unittest discover tests` passes, and `python3 skills/founder-po/scripts/po_lint.py <dir>` prints `ok` on a `.po/` made from the templates. When the judge rule in `references/roles.md` changes, give a fresh subagent only that rule and the unlabeled pairs from `tests/idea_pairs.tsv` and `tests/idea_pairs_heldout.tsv`, and check its answers against the labels.
 6. **Never commit secrets or private information**: no tokens, employer or internal names, personal emails, or home paths.
 
 ## Project rules

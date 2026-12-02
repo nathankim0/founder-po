@@ -107,10 +107,12 @@ skills/founder-po/SKILL.md            始终加载的主体：态度、12 条原
 skills/founder-po/references/         按需加载的行动手册，每次只读一节
   conflicts.md                        来源观点不一致时的 31 条按条件裁定规则
   operating-loop.md                   早间运行的步骤
+  roles.md                            在独立上下文中运行的生成者、评审者、反驳者角色
   memory.md                           .po/ 的上限、清理和防污染规则
   sources.md                          99 场来源演讲
 skills/founder-po/templates/          .po/ 文件和任务说明格式
 skills/founder-po/scripts/po_lint.py  上限与新鲜度检查
+tests/                                lint 测试和用于检验评审者的标注创意对
 ```
 
 ## 致谢
