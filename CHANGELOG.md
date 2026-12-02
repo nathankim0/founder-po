@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-02
+
+### Changed
+
+- Bets are sized to grow the product. Log checks, holdouts, and copy tests are evidence for choosing a bet, not the conclusion. Every run ends with something to build, with a current and target number large enough to move carrying capacity. When all checks are rejected, the skill keeps digging for demand without supply (frequent searches with low click-through, searchers per listing, high-value trades done outside the app) instead of reporting a small fix.
+- The report opens with the proposal ("build X, because Y, it moves Z from A to B"), not with the diagnosis.
+
 ## [1.3.0] - 2026-12-02
 
 ### Changed
