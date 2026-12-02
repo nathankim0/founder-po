@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-02
+
+### Changed
+
+- Manual operations are designed for AI, not people. Listing on someone's behalf, review, support, and sorting become "photo or voice in, AI drafts, user confirms", and a person handles only cases the AI is unsure about and money, identity, or report decisions. `product.md` gets an `운영 인력` field; when it is 1–2 people or unknown, specs must replace per-transaction human work and state how many people the target volume would need. The rule is added to conflicts 28 as a condition on the manual-MVP advice.
+
 ## [1.4.0] - 2026-12-02
 
 ### Changed
