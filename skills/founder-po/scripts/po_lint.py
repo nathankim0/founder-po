@@ -84,6 +84,26 @@ def main():
                 warn.append(f"daily/{p.name}: older than {DAILY_KEEP_DAYS} days -> move to archive/daily/")
             if len(lines(p)) > DAILY_MAX_LINES:
                 warn.append(f"daily/{p.name}: {len(lines(p))} lines > {DAILY_MAX_LINES}")
+        # repeated ideas: the newest daily should mostly hold ideas not raised before
+        def ideas(path):
+            out, on = [], False
+            for l in lines(path):
+                if l.startswith("## "):
+                    on = l.startswith("## 아이디어")
+                elif on and l.startswith("- ") and "<" not in l and "(재등장" not in l:
+                    out.append(re.sub(r"\W+", "", l[2:]).lower())
+            return out
+        files = sorted(dd.glob("*.md"))
+        if len(files) >= 2:
+            newest = parse_date(files[-1].stem[:10])
+            recent = [f for f in files[:-1] if not newest or not parse_date(f.stem[:10]) or (newest - parse_date(f.stem[:10])).days <= 14]
+            seen = {i for f in recent for i in ideas(f)}
+            cur = ideas(files[-1])
+            dup = [i for i in cur if i in seen]
+            if cur and len(dup) * 10 > len(cur) * 3:
+                warn.append(f"daily/{files[-1].name}: {len(dup)}/{len(cur)} ideas repeat earlier days. Raise new ones or mark (재등장: <새 근거>)")
+            if cur and not any(l.startswith("공급원:") for l in lines(files[-1])):
+                warn.append(f"daily/{files[-1].name}: missing 공급원: line")
 
     hd = root / "handoff"
     if hd.is_dir():
