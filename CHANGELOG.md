@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-02
+
+### Fixed
+
+- `po_lint.py` now catches reworded ideas, not only exact repeats. It compares character pairs after dropping the sentence frame shared by most idea lines, and counts a match at 0.55 overlap or more.
+- `po_lint.py` warns when the newest daily file has fewer than 10 ideas, and checks the `공급원:` line even when there is only one daily file.
+
 ## [1.1.0] - 2026-12-02
 
 ### Changed

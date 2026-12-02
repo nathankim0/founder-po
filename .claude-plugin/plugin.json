@@ -1,6 +1,6 @@
 {
   "name": "founder-po",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A product owner skill that thinks like a top startup founder: diagnoses the growth bottleneck of an app, picks today's bets, writes task specs for other agents, judges the results, and keeps a small bounded memory.",
   "author": {
     "name": "nathankim0",
