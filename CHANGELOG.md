@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-02
+
+### Added
+
+- `references/roles.md`: ideation and selection run as separate roles in separate contexts. Three generators each get one idea source and never see past ideas; a judge who wrote none of them merges duplicates, marks overlaps with the last 14 days and running bets, applies the gates, and scores; a critic argues only against the top 1 to 2 candidates. Without subagents, the roles run one at a time and pass only their output files.
+- The judge decides overlap by target, mechanism, and metric, not wording. On 100 labeled pairs (60 written for calibration, 40 held out in other domains by a separate agent), a blind judge given only the rule got all 100 right; character-pair overlap got about half (32 of 60, 20 of 40).
+- The critic answers four fixed points per candidate: two likely failure reasons (checking for correlation-only evidence), what cannot be undone by turning it off, any constraint breach marked `제약 위반:` (which blocks that test), and a cheaper test than the candidate's own.
+- Weekly outcome review: check whether the last 2 weeks of bets moved the bottleneck, and change the inputs (data, interviews, unused sources) instead of tightening idea rules when runs go in circles.
+- `tests/`: unit tests for `po_lint.py` and the labeled idea pairs.
+
+### Changed
+
+- `po_lint.py` no longer guesses whether two ideas mean the same thing. It checks only what can be counted: at least 10 ideas, the `공급원:` line, word-for-word repeats left unmarked, and repeat marks above 30% as a signal to change inputs.
+
 ## [1.1.1] - 2026-12-02
 
 ### Fixed
