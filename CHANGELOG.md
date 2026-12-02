@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-02
+
+### Changed
+
+- The skill now ends with a conclusion instead of handing the thinking back. The report opens with one line: what to do next, which number says so, and what it should move. It drops filtered-out ideas, process notes, and caveat lists.
+- Checks that existing data can answer (queries, logs, events, reading code or config) are no longer handed off. The skill runs them in the same run, directly or with one subagent per check, judges the result, and repeats up to three times until a product-change bet stands. Specs are written only for product changes.
+- "Needs a human decision" is now "Needs approval": the skill decides, writes one chosen plan and the next action once approved, and keeps at most three items. The human answers yes or no.
+
 ## [1.2.1] - 2026-12-02
 
 ### Fixed
