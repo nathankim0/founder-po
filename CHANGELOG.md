@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-02
+
+### Added
+
+- Market researcher role. Each final candidate goes to it alongside the critic, and it is required when users already do the job elsewhere. It lists where users solve the job today and what each alternative lacks, writes why users would pick us instead (or a `차별점 없음:` line), and pulls one to three reference services from other markets, split into what to use now and later, with source URLs. The main role rewrites or drops a bet with no differentiation. Specs and the report carry "why us" with sources.
+
 ## [1.5.0] - 2026-12-02
 
 ### Changed
