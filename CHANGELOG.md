@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-02
+
+### Fixed
+
+- The judge now checks constraints first, as gate 0: an idea or its cheapest test must not break the product's constraints, its "won't do" list, or the money, identity, and regulation principles. Personal data counts as consented only when its owner agreed to that use. An idea passes only with a concrete test that stays within the constraints; conditions like "if consent is obtained" no longer pass it. The critic now looks for what the judge missed.
+- The judge also receives today's row of the stage table, so the stage gate has its "don't do" list.
+
 ## [1.2.0] - 2026-12-02
 
 ### Added
