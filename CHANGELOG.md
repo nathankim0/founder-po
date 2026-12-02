@@ -2,6 +2,34 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+## [1.1.0] - 2026-12-02
+
+### Changed
+
+- Ideation no longer repeats itself run after run: each run uses the 3 least-used idea sources, checks the last 14 days of ideas, and needs at least 7 of 10 ideas to be new. A repeat needs new evidence and a `(재등장: ...)` mark.
+- Bottleneck diagnosis computes the CC ceiling right after the plateau check, so an app nearing its ceiling is not stuck fixing activation first. CC uses monthly churn over start-of-month MAU, and "reaching" CC means 90% of it on the last 3 months' trend.
+- Stage rows no longer overlap: PMF-after below 80% of CC, expansion at 80% or more.
+- Source picking is defined: fewest uses in the last 14 days, then least recent, then lowest number; sources with no data yet are skipped; source 8 replaces the third slot on "new value" days.
+- When the bottleneck changes, old bets stay until their judgement date; if all 5 slots are full, the one judged last is closed to make room.
+- Money, identity, and regulated flows use waitlists or manual service instead of fake buttons.
+- A strategic option whose first cheap test an agent can start is also placed as a bet; a 4th option drops the weakest.
+- Repeated reviews and support tickets count as confidence 3; the exploration bet counts within the day's 1 to 3 bets.
+- `product.md` gets an `자산` section, and the daily template shows the measurement, new-value, flipped, and re-raised idea formats.
+- `po_lint.py` checks repeated ideas against the last 14 days only.
+- At least 2 ideas per run come from flipped directions: remove a feature, do the opposite, no development, a 10x goal, or one extreme user.
+- One low-confidence, high-impact exploration bet may run at a time, so new ideas are not always outscored by safe ones.
+- Removed the fixed list of example mechanics that anchored ideas.
+- `po_lint.py` warns when more than 30% of the newest day's ideas repeat earlier days, or when the `공급원:` line is missing.
+
+### Added
+
+- CC ceiling check in bottleneck diagnosis: when the current product is forecast to hit its Carrying Capacity within 4 to 6 months, the bottleneck becomes "new value" instead of squeezing the same funnel.
+- A "new value" path: list assets (users, trust, data, usage frequency), find jobs users solve outside the app in the same context, pair them, filter by "same context", and score speed by the cheapest signal (fake button, waitlist) instead of the full build.
+- Strategic options: bets that need licenses, capital, or partners go to the human-decision list with evidence and a first cheap test, at most 3 at a time, and are reviewed weekly.
+- Idea source 8: jobs users already solve outside the app that the product's assets could replace.
+
 ## [1.0.0] - 2026-12-02
 
 ### Added
