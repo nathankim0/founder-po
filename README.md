@@ -30,7 +30,7 @@ founder-po solves this in three ways:
 
 | Mode | When | What happens |
 |---|---|---|
-| What next | "what should we do next", "why aren't we growing", a scheduled morning run | stage check, bottleneck, 10+ ideas, scored bets, task specs |
+| What next | "what should we do next", "why aren't we growing", a scheduled morning run | stage check, bottleneck, 10+ ideas, scored bets, read-only checks run on the spot, one recommendation, specs only for product changes |
 | Review | results come back from a handed-off task | accept, request changes, or drop, based only on returned evidence |
 | Ideation | "give me ideas for X" | ideas mined from behavior traces, drop-off points, and proven mechanics |
 | Metrics | "look at our numbers" | retention plateau, Carrying Capacity (daily new users ÷ daily churn rate), aha moment, activation, inflow breakdown |

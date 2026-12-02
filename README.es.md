@@ -30,7 +30,7 @@ founder-po lo resuelve de tres maneras:
 
 | Modo | Cuándo | Qué pasa |
 |---|---|---|
-| Qué sigue | "¿qué hacemos ahora?", "¿por qué no crecemos?", una ejecución programada cada mañana | diagnóstico de etapa, cuello de botella, más de 10 ideas, apuestas puntuadas, especificaciones de tareas |
+| Qué sigue | "¿qué hacemos ahora?", "¿por qué no crecemos?", una ejecución programada cada mañana | diagnóstico de etapa, cuello de botella, más de 10 ideas, apuestas puntuadas, verificaciones de solo lectura ejecutadas al momento, una recomendación, especificaciones solo para cambios de producto |
 | Revisión | vuelven los resultados de una tarea entregada | aceptar, pedir cambios o descartar, solo con la evidencia recibida |
 | Ideación | "dame ideas para X" | ideas extraídas de rastros de comportamiento, puntos de abandono y mecánicas ya probadas |
 | Métricas | "revisa nuestros números" | meseta de retención, Carrying Capacity (nuevos usuarios diarios ÷ tasa de abandono diaria), momento "ajá", activación, desglose de entradas |
