@@ -106,7 +106,7 @@ skills/founder-po/SKILL.md            항상 로드되는 본문: 태도, 원칙
 skills/founder-po/references/         필요할 때 한 절씩만 여는 플레이북
   conflicts.md                        출처끼리 엇갈리는 31곳의 조건부 판단 규칙
   operating-loop.md                   아침 실행 절차
-  roles.md                            서로 다른 맥락에서 실행하는 생성자·판정자·반론자 역할
+  roles.md                            서로 다른 맥락에서 실행하는 생성자·판정자·반론자·시장 조사자 역할
   memory.md                           .po/ 상한·정리·오염 방지 규칙
   sources.md                          출처 발표 99편
 skills/founder-po/templates/          .po/ 파일과 작업 명세 형식
