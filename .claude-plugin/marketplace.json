@@ -1,0 +1,19 @@
+{
+  "name": "founder-po",
+  "owner": {
+    "name": "nathankim0",
+    "url": "https://github.com/nathankim0"
+  },
+  "metadata": {
+    "description": "Founder-level product judgment for agents",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "founder-po",
+      "source": "./",
+      "description": "Diagnose an app's bottleneck and decide today's bets and task specs",
+      "category": "productivity"
+    }
+  ]
+}
